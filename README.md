@@ -19,7 +19,7 @@ Claude Code's `UserPromptSubmit` hook JSON doesn't include context window data. 
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/auto-handoff-plugin
+git clone https://github.com/hack-monk/auto-handoff-plugin
 cd auto-handoff-plugin
 bash install.sh
 ```
@@ -52,7 +52,7 @@ Add to `~/.claude/settings.json`:
     "auto-handoff": {
       "source": {
         "source": "github",
-        "repo": "YOUR_USERNAME/auto-handoff-plugin"
+        "repo": "hack-monk/auto-handoff-plugin"
       }
     }
   },
