@@ -1,0 +1,11 @@
+{
+  "name": "auto-handoff",
+  "owner": { "name": "auto-handoff-plugin" },
+  "plugins": [
+    {
+      "name": "auto-handoff",
+      "source": "./",
+      "description": "Automatically saves session context to HANDOFF.md when context window hits 90%"
+    }
+  ]
+}
